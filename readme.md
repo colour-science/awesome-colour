@@ -124,6 +124,7 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome)** list. Ple
 - [Optics Primer](https://www.photonstophotos.net/GeneralTopics/Lenses/Optics_Primer/Optics_Primer.htm) - A primer to introduce optical principals to photographers
 - [Photons to Photos](http://photonstophotos.net) - Camera sensor data
 - [SMPTE Metadata Registers](https://registry.smpte-ra.org/apps/pages) - Registers of metadata items identified by SMPTE Universal Labels
+- [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) - Online calculator for IEC 61966-2-1 sRGB piecewise linearization, CIE BT.709 relative luminance, and Porter-Duff translucent overlay contrast ratios on video poster frames.
 - [Subpixel Zoo - A Catalog of Subpixel Geometry](https://geometrian.com/programming/reference/subpixelzoo/index.php) - A comprehensive gallery of various display subpixels
 - [The Pumpkin - Optics](http://dougkerr.net/Pumpkin/#Optics) - Optics, digital photography and imaging articles by Doug A. Kerr
 
