@@ -65,6 +65,7 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome)** list. Ple
 
 - [Akiyoshi's Illusion Pages](http://www.ritsumei.ac.jp/~akitaoka/index-e.html) - Optical illusions
 - [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) - Curated list of awesome computer vision resources
+- [BlenderAPI Color Temperature Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin) - Blackbody colours from 1000 K to 15000 K computed from Planck's law with the CIE 1931 2° observer, with linear Rec.709 and ACEScg values and mired conversion
 - [Bruce Lindbloom](http://brucelindbloom.com) - Online resource for colour conversion mathematics
 - [CG Cinematography](https://chrisbrejon.com/cg-cinematography) - Online book by chris brejon
 - [CIE Termlist](https://cie.co.at/e-ilv) - Over 1400 definitions of colour science terms
