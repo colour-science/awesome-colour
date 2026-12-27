@@ -7,6 +7,7 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome)** list. Ple
 ## Applications
 
 - [CIE Color Calculator](http://www.brucelindbloom.com/ColorCalculator.html) - Online conversion between most of the CIE color models
+- [Color Contrast Checker](https://z-ax.com/hexcolor/color-contrast-checker/) - Online WCAG 2 contrast ratio calculator from sRGB relative luminance, with live text preview.
 - [LUTCalc](https://cameramanben.github.io/LUTCalc) - Online and desktop application for generating, analysing and previewing 1D and 3D Lookup Tables (LUTs) for video cameras
 - [OpenColorIO](http://opencolorio.org) - Complete colour management solution geared towards motion picture production
 - [pfstools](http://pfstools.sourceforge.net) - Command line tools for manipulating HDR images and video in a variety of formats
